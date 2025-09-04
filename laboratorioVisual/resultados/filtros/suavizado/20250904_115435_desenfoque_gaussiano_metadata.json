@@ -1,0 +1,11 @@
+{
+  "filter_name": "desenfoque_gaussiano",
+  "filter_type": "suavizado",
+  "timestamp": "20250904_115435",
+  "image_path": "resultados/filtros/suavizado/20250904_115435_desenfoque_gaussiano.png",
+  "image_shape": [
+    536,
+    547,
+    3
+  ]
+}

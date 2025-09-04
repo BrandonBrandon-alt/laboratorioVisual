@@ -1,0 +1,11 @@
+{
+  "filter_name": "desenfoque_promedio",
+  "filter_type": "suavizado",
+  "timestamp": "20250904_115434",
+  "image_path": "resultados/filtros/suavizado/20250904_115434_desenfoque_promedio.png",
+  "image_shape": [
+    536,
+    547,
+    3
+  ]
+}

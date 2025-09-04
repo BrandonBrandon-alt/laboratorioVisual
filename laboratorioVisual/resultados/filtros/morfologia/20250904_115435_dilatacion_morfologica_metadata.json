@@ -1,0 +1,10 @@
+{
+  "filter_name": "dilatacion_morfologica",
+  "filter_type": "morfologia",
+  "timestamp": "20250904_115435",
+  "image_path": "resultados/filtros/morfologia/20250904_115435_dilatacion_morfologica.png",
+  "image_shape": [
+    536,
+    547
+  ]
+}

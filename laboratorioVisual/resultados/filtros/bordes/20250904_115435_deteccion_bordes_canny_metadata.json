@@ -1,0 +1,10 @@
+{
+  "filter_name": "deteccion_bordes_canny",
+  "filter_type": "bordes",
+  "timestamp": "20250904_115435",
+  "image_path": "resultados/filtros/bordes/20250904_115435_deteccion_bordes_canny.png",
+  "image_shape": [
+    536,
+    547
+  ]
+}

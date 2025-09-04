@@ -1,0 +1,10 @@
+{
+  "filter_name": "escala_grises",
+  "filter_type": "conversion",
+  "timestamp": "20250904_115435",
+  "image_path": "resultados/filtros/conversion/20250904_115435_escala_grises.png",
+  "image_shape": [
+    536,
+    547
+  ]
+}

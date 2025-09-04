@@ -1,0 +1,2 @@
+timestamp,imagen_fuente,metodos_usados,objetos_detectados,archivo_excel,archivo_pdf,archivo_txt,notas
+20250904_094242,4.png,umbral_fijo|otsu|adaptativo,3,analisis_metricas_20250904_094243.xlsx,reporte_ejecutivo_20250904_094243.pdf,reporte_ejecutivo_20250904_094243.txt,Procesamiento completo con 11 imágenes guardadas
